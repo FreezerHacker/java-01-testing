@@ -1,0 +1,18 @@
+package exercise1;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Library {
+    private final List<String> books = new ArrayList<>();
+
+    public List<String> getBooks() {
+        return books;
+    }
+
+    public void addBook(String title) {
+        books.add(title);
+    }
+
+
+}
