@@ -22,6 +22,12 @@ public class Library {
         books.add(position, title);
     }
 
+    public void removeBook(String title) {
+        books.remove(title);
+    }
+
+
+
 
 
 

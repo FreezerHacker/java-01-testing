@@ -63,5 +63,17 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void removeBookReducesSize() {
+
+        Library library = new Library();
+        library.addBook("joselito");
+        library.addBook("manolito");
+        library.removeBook("joselito");
+
+        assertThat(library.getBooks()).hasSize(1);
+
+    }
+
 
 }
