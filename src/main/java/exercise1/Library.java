@@ -12,7 +12,9 @@ public class Library {
     }
 
     public void addBook(String title) {
-        books.add(title);
+        if (!books.contains(title)) {
+            books.add(title);
+        }
     }
 
     public String getBook(int position) {
@@ -20,7 +22,9 @@ public class Library {
     }
 
     public void addBookInPosition(int position, String title) {
-        books.add(position, title);
+        if (!books.contains(title)) {
+            books.add(position, title);
+        }
     }
 
     public void removeBook(String title) {

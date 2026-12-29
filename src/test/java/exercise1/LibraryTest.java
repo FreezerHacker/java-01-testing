@@ -90,5 +90,16 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void noDuplicateTitles() {
+
+        Library library = new Library();
+        library.addBook("joselito");
+        library.addBook("joselito");
+
+        assertThat(library.getBooks()).hasSize(1);
+
+    }
+
 
 }
