@@ -75,5 +75,20 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void sortedBooksDoesNotChangeOriginal() {
+
+        Library library = new Library();
+        library.addBook("pepito");
+        library.addBook("joselito");
+        library.addBook("manolito");
+
+        var sortedBooks = library.getSortedBooks();
+
+        assertThat(sortedBooks).containsExactly("joselito", "manolito", "pepito");
+        assertThat(library.getBooks()).containsExactly("pepito", "joselito", "manolito");
+
+    }
+
 
 }

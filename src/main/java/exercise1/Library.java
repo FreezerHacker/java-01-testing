@@ -2,6 +2,7 @@ package exercise1;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Collections;
 
 public class Library {
     private final List<String> books = new ArrayList<>();
@@ -24,6 +25,12 @@ public class Library {
 
     public void removeBook(String title) {
         books.remove(title);
+    }
+
+    public List<String> getSortedBooks() {
+        List<String> sortedBooks = new ArrayList<>(books);
+        Collections.sort(sortedBooks);
+        return sortedBooks;
     }
 
 
