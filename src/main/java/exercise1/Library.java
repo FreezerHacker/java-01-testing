@@ -18,6 +18,10 @@ public class Library {
         return books.get(position);
     }
 
+    public void addBookInPosition(int position, String title) {
+        books.add(position, title);
+    }
+
 
 
 

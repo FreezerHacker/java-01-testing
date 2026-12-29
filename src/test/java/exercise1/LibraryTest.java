@@ -51,5 +51,17 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void addBookInPosition() {
+
+        Library library = new Library();
+        library.addBook("joselito");
+        library.addBook("pepito");
+        library.addBookInPosition(1, "manolito");
+
+        assertThat(library.getBooks()).containsExactly("joselito", "manolito", "pepito");
+
+    }
+
 
 }
