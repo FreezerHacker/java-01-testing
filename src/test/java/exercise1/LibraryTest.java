@@ -39,4 +39,17 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void getBookByPosition() {
+
+        Library library = new Library();
+        library.addBook("joselito");
+        library.addBook("manolito");
+        library.addBook("pepito");
+
+        assertThat(library.getBook(1)).isEqualTo("manolito");
+
+    }
+
+
 }

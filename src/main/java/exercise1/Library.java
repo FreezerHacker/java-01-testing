@@ -14,5 +14,11 @@ public class Library {
         books.add(title);
     }
 
+    public String getBook(int position) {
+        return books.get(position);
+    }
+
+
+
 
 }
