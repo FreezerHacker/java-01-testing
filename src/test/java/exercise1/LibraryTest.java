@@ -26,4 +26,17 @@ class LibraryTest {
 
     }
 
+    @Test
+    public void positionIsCorrect() {
+
+        Library library = new Library();
+        var books = library.getBooks();
+        library.addBook("joselito");
+        library.addBook("manolito");
+        library.addBook("pepito");
+
+        assertThat(books).containsExactly("joselito", "manolito", "pepito");
+
+    }
+
 }
