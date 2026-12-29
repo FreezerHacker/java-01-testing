@@ -11,6 +11,18 @@ class LibraryTest {
         var books = library.getBooks();
         assertThat(books).isNotNull();
 
+    }
+
+    @Test
+    public void collectionSize() {
+
+        Library library = new Library();
+        var books = library.getBooks();
+        library.addBook("joselito");
+        library.addBook("manolito");
+        library.addBook("pepito");
+
+        assertThat(books).hasSize(3);
 
     }
 
