@@ -28,3 +28,9 @@ Open the project in IntelliJ, right click on `src/test/java` → Run 'All Tests'
 - Throws an `IllegalArgumentException` if the number is negative or bigger than 8 digits
 
 The tests are in `DniTest`. It uses a parameterized test with `@CsvSource` to check 11 DNI numbers, and two more tests for the invalid numbers.
+
+## Exercise 3 - Exception control
+
+`ArrayInexistentPosition` class with a method that tries to access a position that doesn't exist in an array, so it throws an `ArrayIndexOutOfBoundsException`.
+
+The test in `ArrayInexistentPositionTest` checks that the exception is thrown.
